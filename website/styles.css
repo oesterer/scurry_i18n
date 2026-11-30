@@ -774,6 +774,14 @@ h4 {
 }
 
 /* Team */
+.team-group-photo {
+  grid-column: 1 / -1;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
 .team-card {
   overflow: hidden;
   padding: 0;
