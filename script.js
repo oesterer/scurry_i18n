@@ -69,7 +69,15 @@
       return;
     }
 
-    const entry = document.querySelector(window.location.hash);
+    let entryId;
+
+    try {
+      entryId = decodeURIComponent(window.location.hash.slice(1));
+    } catch (error) {
+      return;
+    }
+
+    const entry = document.getElementById(entryId);
 
     if (!entry || !entry.matches('[data-blog-entry]')) {
       return;
