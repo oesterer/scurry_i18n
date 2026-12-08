@@ -1424,6 +1424,7 @@ h4 {
 
 .blog-body p,
 .blog-body ul,
+.blog-body ol,
 .blog-body blockquote {
   margin-bottom: 18px;
 }
@@ -1440,6 +1441,30 @@ h4 {
 
 .blog-body ul {
   padding-left: 22px;
+}
+
+.blog-body ol {
+  padding-left: 28px;
+}
+
+.blog-predictions > li {
+  margin-bottom: 24px;
+  padding-left: 6px;
+}
+
+.blog-predictions > li::marker {
+  color: var(--accent-deep);
+  font-weight: 800;
+}
+
+.blog-predictions > li > strong {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+
+.blog-predictions > li > p {
+  margin-bottom: 0;
 }
 
 .blog-body li {
